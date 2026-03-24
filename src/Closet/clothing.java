@@ -6,7 +6,7 @@ public class clothing {
 	boolean bottom;
 	String name;
 	String description;
-	int itemNumber;
+	String itemNumber;
 	String type;
 	
 	
@@ -35,7 +35,7 @@ public class clothing {
 		d=description;
 	}
 	
-	public void setItemNumber(int i) {
+	public void setItemNumber(String i) {
 		i = itemNumber;
 	}
 	
@@ -66,7 +66,7 @@ public class clothing {
 		return description;
 	}
 	
-	public int getItemNumber() {
+	public String getItemNumber() {
 		return itemNumber;
 	}
 	
@@ -74,19 +74,19 @@ public class clothing {
 		return type;
 	}
 	
-	public clothing(String color, String size,String type) {
+	public clothing(String name, String color, String size,String type, String itemNumber, String description) {
 		this.color=color;
 		this.size=size;
-		//n=name;
-		//d=description;
+		this.name=name;
+		this.description=description;
 		//t=top;
 		//b=bottom;
-		//i=itemNumber;
+		this.itemNumber=itemNumber;
 		this.type=type;
 	}
 	
 	@Override
 	public String toString() {
-		return type + " "+size + " "+ color;
+		return name +" " +type+ " "+size + " "+ color+" "+itemNumber+" "+ description;
 	}
 }
